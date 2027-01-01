@@ -102,7 +102,7 @@
   - type: ESBreakable
     threshold: 50
     sound:
-      collection: MetalBreak
+      collection: gib
 
 - type: entity
   parent: BaseStructure
