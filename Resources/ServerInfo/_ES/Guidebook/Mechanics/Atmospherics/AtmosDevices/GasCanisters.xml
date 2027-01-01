@@ -3,7 +3,7 @@
   <Box>
     <GuideEntityEmbed Entity="AirCanister"/>
     <GuideEntityEmbed Entity="OxygenCanister"/>
-    <GuideEntityEmbed Entity="NitrogenCanister"/>
+    <GuideEntityEmbed Entity="PlasmaCanister"/>
   </Box>
   <Box>
     <GuideEntityEmbed Entity="CarbonDioxideCanister"/>
@@ -14,12 +14,12 @@
   Gas canisters are a way to store gas in a portable container for easy transport.
   They can store [color=orange][protodata="StorageCanister" comp="GasCanister" member="Volume"/] liters[/color] of gas.
 
-  You can connect handheld tanks to a gas canister to refill them using the release valve on the canister.
-  The release valve also has a adjustable pressure regulator to control the pressure of the handheld tank connected.
+  You can connect handheld tanks to a gas canister to refill them.
+  While refilling, you can adjust the pressure the handheld tank connected will be refilled to via the release valve.
 
-  Opening the release valve on a canister with no handheld tank connected will release gas into the atmosphere, at the specified regulator pressure.
+  Opening the release valve on a canister with no handheld tank connected will [bold]release gas into the atmosphere[/bold].
 
-  [bold]Be sure to close the release valve before you eject your handheld tank![/bold]
+  [color=red][bold]Be sure to close the release valve before you eject your handheld tank![/bold][/color]
 
   ## Connector Ports
   Gas canisters and [textlink="portable scrubbers" link="PortableScrubber"] can be connected to a [textlink="pipenet" link="PipeNetworks"] by anchoring (wrenching) the device on top of a connector.
